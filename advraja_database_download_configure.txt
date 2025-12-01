@@ -1,0 +1,25 @@
+* download database
+1. Connect Ubuntu using pem file on git bash
+2. sudo mysql -u root -p
+3. mysqldump -u root -p django_db > django_db_backup.sql
+4. connect using WinSCP
+5. download database
+
+* upload database in wampserver64
+Step 1: Open Command Prompt. Run as Administrator.
+Step 2: Go to MySQL bin folder. Usually:
+	cd C:\wamp64\bin\mysql\mysql8.0.x\bin
+	(Choose the folder that matches your version.)
+Step 3: Log in to MySQL
+	mysql -u root -p
+	Enter your password (or press Enter if no password).
+
+Step 4: Create your database (if not created)
+	CREATE DATABASE mydatabase;
+
+Step 5: Exit MySQL
+exit;
+
+Step 6: Import the SQL file
+	Run this command:
+	mysql -u root -p mydatabase < "D:\backup\mydb.sql"
